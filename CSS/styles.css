@@ -1,0 +1,10 @@
+body {
+    background-color: honeydew;
+}
+h1 {
+    color: gold;
+    text-align: center;
+    font-size: 4rem;
+    font: bold;
+    font-family: monospace;
+}
